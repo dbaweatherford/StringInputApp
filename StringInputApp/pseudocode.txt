@@ -1,0 +1,12 @@
+START
+
+FOR 3 iterations
+    Prompt user for first string
+    Read first string
+    Prompt user for second string
+    Read second string
+    Concatenate the two strings
+    Display the result
+END FOR
+
+END
